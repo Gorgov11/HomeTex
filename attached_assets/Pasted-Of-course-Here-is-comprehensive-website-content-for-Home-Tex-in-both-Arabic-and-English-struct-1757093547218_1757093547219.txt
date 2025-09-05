@@ -1,0 +1,207 @@
+Of course. Here is comprehensive website content for **Home Tex** in both Arabic and English, structured for key pages of a modern website.
+
+---
+
+### **1. Home Page / الصفحة الرئيسية**
+
+**English (EN):**
+```html
+<head>
+    <title>Home Tex | Premium Curtains & Blinds in Cairo</title>
+    <meta name="description" content="Transform your home with Home Tex's premium curtains, blinds, and decor. Custom-made solutions, free consultation, and professional installation in Cairo and North Coast.">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <h1>Redefine Your Living Space</h1>
+    <p>Discover the perfect blend of style, quality, and elegance with our custom curtains and blinds. Your dream home is just a curtain away.</p>
+    <button>Explore Our Collection</button>
+    <button>Book a Free Consultation</button>
+
+    <!-- Value Propositions -->
+    <div>
+        <h3>Trend-Setting Designs</h3>
+        <p>From classic to contemporary, find the perfect style to match your personality.</p>
+    </div>
+    <div>
+        <h3>Unmatched Quality</h3>
+        <p>We use only the finest fabrics and materials, crafted for durability and beauty.</p>
+    </div>
+    <div>
+        <h3>Expert Service</h3>
+        <p>From free consultation to precise installation, we handle every detail for you.</p>
+    </div>
+</body>
+```
+
+**Arabic (AR):**
+```html
+<head>
+    <title>هوم تكس | ستائر ومستلزمات ديكور لفائف في القاهرة</title>
+    <meta name="description" content="جدد منزلك مع هوم تكس. نقدم ستائر وفائف وديكور متميزة، حلول مخصصة، استشارات مجانية، وتركيب محترف في القاهرة والساحل الشمالي.">
+</head>
+
+<body>
+    <!-- قسم البطل -->
+    <h1>أعد تعريف مساحة معيشتك</h1>
+    <p>اكتشف المزيج المثالي بين الأناقة والجودة والفخامة مع ستائرنا وفائفنا المخصصة. منزل أحلامك على بعد ستارة واحدة.</p>
+    <button>استكشف مجموعتنا</button>
+    <button>احجز استشارة مجانية</button>
+
+    <!-- نقاط البيع -->
+    <div>
+        <h3>تصاميم عصرية</h3>
+        <p>من الكلاسيكي إلى المعاصر، وجد النمط المثالي الذي يعكس شخصيتك.</p>
+    </div>
+    <div>
+        <h3>جودة لا تضاهى</h3>
+        <p>نستخدم فقط أجود الأقمشة والخامات، مصنوعة لتكون متينة وجميلة.</p>
+    </div>
+    <div>
+        <h3>خدمة احترافية</h3>
+        <p>من الاستشارة المجانية إلى التركيب الدقيق، نحن نتعامل مع كل التفاصيل لك.</p>
+    </div>
+</body>
+```
+
+---
+
+### **2. About Us Page / صفحة من نحن**
+
+**EN:**
+```html
+<h2>Welcome to Home Tex</h2>
+<p>Since our founding, Home Tex has been a trusted name in Cairo for transforming houses into beautiful, personalized homes. We believe that the right window treatment is the final, crucial touch that completes any room.</p>
+<p>Our passion is to provide our customers with not just products, but complete solutions that reflect their unique style and ensure their comfort and privacy.</p>
+
+<h3>Our Mission</h3>
+<p>To deliver exceptional quality, innovative designs, and expert service, making premium home decor accessible to everyone.</p>
+
+<h3>Our Vision</h3>
+<p>To be the leading inspiration for home styling in Egypt, known for our craftsmanship, customer care, and timeless elegance.</p>
+```
+
+**AR:**
+```html
+<h2>مرحبًا بكم في هوم تكس</h2>
+<p>منذ تأسيسنا، ونحن اسم موثوق في القاهرة لتحويل المنازل إلى مساحات جميلة وشخصية. نحن نؤمن أن اللمسة الأخيرة والأهم لأي غرفة هي معالجة النوافذ المناسبة.</p>
+<p>شغفنا هو أن نقدم لعملائنا ليس只是 منتجات، بل حلولًا كاملة تعكس طابعهم الفريد وتضمن راحتهم وخصوصيتهم.</p>
+
+<h3>رسالتنا</h3>
+<p>تقديم جودة استثنائية وتصاميم مبتكرة وخدمة احترافية، وجعل ديكور المنزل الراقي في متناول الجميع.</p>
+
+<h3>رؤيتنا</h3>
+<p>أن نكون المصدر الأول للإلهام في مجال ديكور المنزل في مصر، المعروفين بحرفيتنا العالية، وخدمة العملاء، والأناقة الخالدة.</p>
+```
+
+---
+
+### **3. Products/Services Page / صفحة المنتجات والخدمات**
+
+**EN:**
+```html
+<h2>Our Products & Services</h2>
+
+<h3>Custom Curtains & Drapes</h3>
+<p>Choose from a vast collection of fabrics, from airy sheers to luxurious blackout drapes, all tailored perfectly to your windows.</p>
+
+<h3>Blinds & Shades</h3>
+<p>Modern and functional solutions for precise light control. Explore our range of roller, vertical, and wooden blinds.</p>
+
+<h3>Professional Consultation</h3>
+<p>Our experts will visit your home, provide style recommendations, and take precise measurements—completely free of charge.</p>
+
+<h3>Installation Service</h3>
+<p>Enjoy a hassle-free experience with our professional installation team, ensuring your window treatments are mounted perfectly.</p>
+
+<h3>North Coast Delivery</h3>
+<p>We offer free delivery and installation to the North Coast. Perfectly equip your chalet for the summer season!</p>
+```
+
+**AR:**
+```html
+<h2>منتجاتنا وخدماتنا</h2>
+
+<h3>ستائر مخصصة</h3>
+<p>اختر من بين مجموعة واسعة من الأقمشة، من الشيفون الشفاف إلى الستائر المعتمة الفاخرة، جميعها مخيطة بشكل مثالي لنوافذك.</p>
+
+<h3>فائف وستائر垂直</h3>
+<p>حلول عصرية ووظيفية للتحكم الدقيق في الإضاءة. اكتشف تشكيلتنا من الستائر اللفافة، العمودية، والخشبية.</p>
+
+<h3>استشارة احترافية مجانية</h3>
+<p>سيقوم خبراؤنا بزيارة منزلك، تقديم نصائح للستايل، وأخذ القياسات بدقة – مجانًا بالكامل.</p>
+
+<h3>خدمة التركيب</h3>
+<p>استمتع بتجربة خالية من المتاعب مع فريق التركيب المحترف الخاص بنا، الذي يضمن تركيب منتجاتك بشكل مثالي.</p>
+
+<h3>توصيل للساحل الشمالي</h3>
+<p>نقدم خدمة التوصيل والتركيب مجانًا إلى الساحل الشمالي. جهز شاليهك بشكل مثالي لموسم الصيف!</p>
+```
+
+---
+
+### **4. Contact Us Page / صفحة اتصل بنا**
+
+**EN:**
+```html
+<h2>Get In Touch</h2>
+<p>Ready to transform your space? Contact us to schedule your free consultation, ask a question, or visit our showroom.</p>
+
+<p>📍 <strong>Address:</strong> Street 12, Al Banafseg District, Tagamo'a First, New Cairo, Egypt</p>
+<p>📞 <strong>Phone:</strong> <a href="tel:+201501199760">01501199760</a></p>
+<p>📍 <strong>Location:</strong> <a href="https://maps.app.goo.gl/UJJZkxNcLwBKEweu" target="_blank">View on Google Maps</a></p>
+
+<!-- Contact Form -->
+<form>
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..."></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
+```
+
+**AR:**
+```html
+<h2>تواصل معنا</h2>
+<p>مستعد لتحويل مساحتك؟ تواصل معنا لجدولة استشارتك المجانية، أو لطرح سؤال، أو لزيارة معرضنا.</p>
+
+<p>📍 <strong>العنوان:</strong> ١٢ حي البنفسج، التجمع الأول، القاهرة الجديدة، مصر</p>
+<p>📞 <strong>الهاتف:</strong> <a href="tel:+201501199760">01501199760</a></p>
+<p>📍 <strong>الموقع:</strong> <a href="https://maps.app.goo.gl/UJJZkxNcLwBKEweu" target="_blank">شاهد على خرائط جوجل</a></p>
+
+<!-- نموذج الاتصال -->
+<form>
+    <label for="name">الاسم بالكامل</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="phone">رقم الهاتف</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="message">الرسالة</label>
+    <textarea id="message" name="message" rows="5" placeholder="أخبرنا عن مشروعك..."></textarea>
+
+    <button type="submit">إرسال الرسالة</button>
+</form>
+```
+
+---
+
+### **5. Call to Action (CTA) Buttons & Phrases / عبارات الحث على الإجراء**
+
+| English (EN) | Arabic (AR) | Usage |
+| :--- | :--- | :--- |
+| `Book a Free Consultation` | `احجز استشارة مجانية` | Primary button |
+| `Explore Our Collection` | `استكشف مجموعتنا` | Secondary button |
+| `Get a Quote` | `احصل على سعر` | For quotes |
+| `View Our Gallery` | `شاهد معرض الصور` | Portfolio link |
+| `Call Us Now` | `اتصل بنا الآن` | Phone number emphasis |
+| `Follow Us on Social Media` | `تابعنا على وسائل التواصل` | Social media section |
+| `Free Delivery & Installation` | `توصيل وتركيب مجاني` | Special offer badge |
+
+This content is designed to be SEO-friendly, customer-centric, and easily integrated into a website structure. It highlights the key selling points: quality, customization, service, and the North Coast delivery.
